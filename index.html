@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life in Weeks — Visualize Your Time</title>
+  <meta name="description" content="A simple, reflective visualization of your life measured in weeks, with statistics on your time, biology, and place in the cosmos." />
+  <meta name="keywords" content="life in weeks, memento mori, life calendar, time visualization, life tracker" />
+  <meta name="author" content="ESWAR NAGA SAI. MOOKIRI" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://github.com/eswar17-coder.github.io/Life-In-Weeks/" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Life in Weeks — Visualize Your Time" />
+  <meta property="og:description" content="A simple, reflective visualization of your life measured in weeks, with statistics on your time, biology, and place in the cosmos." />
+  <meta property="og:url" content="https://github.com/eswar17-coder.github.io/Life-In-Weeks/" />
+  <meta property="og:image" content="assets/images/og-preview.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Life in Weeks — Visualize Your Time" />
+  <meta name="twitter:description" content="A simple, reflective visualization of your life measured in weeks." />
+  <meta name="twitter:image" content="assets/images/og-preview.png" />
+
+  <meta name="theme-color" content="#f9fafb" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <div class="container">
+      <header>
+        <h1 class="page-title">Life in weeks</h1>
+        <p class="page-subtitle">A simple visualization to reflect on the passage of time</p>
+      </header>
+
+      <!-- Step 1: birthdate input -->
+      <section id="step-input" class="card">
+        <h2 class="card-title">When were you born?</h2>
+        <label for="birthdate" class="visually-hidden">Birthdate</label>
+        <input
+          type="date"
+          id="birthdate"
+          class="date-input"
+          required
+          aria-required="true"
+        />
+        <button id="visualize-btn" class="btn btn-primary" disabled>
+          Visualize your time
+        </button>
+      </section>
+
+      <!-- Step 2: results (hidden until calculated) -->
+      <section id="step-results" class="hidden">
+        <section class="card">
+          <h2 class="card-title">Your life in weeks</h2>
+          <div id="week-grid" class="week-grid" role="img" aria-label="Grid representing every week of an average lifespan"></div>
+
+          <p id="hover-info" class="hover-info" aria-live="polite"></p>
+
+          <div class="legend">
+            <div class="legend-item">
+              <span class="legend-swatch swatch-past" aria-hidden="true"></span>
+              <span>Past</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-swatch swatch-present" aria-hidden="true"></span>
+              <span>Present</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-swatch swatch-future" aria-hidden="true"></span>
+              <span>Future</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">Life highlights</h2>
+          <div id="stats-highlights" class="stats-block"></div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">Societal context</h2>
+          <div id="stats-societal" class="stats-block"></div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">Cosmic perspective</h2>
+          <div id="stats-cosmic" class="stats-block"></div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title">Natural world</h2>
+          <div id="stats-natural" class="stats-block"></div>
+        </section>
+
+        <button id="reset-btn" class="btn btn-secondary">Start over</button>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

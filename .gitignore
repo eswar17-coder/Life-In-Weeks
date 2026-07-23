@@ -1,0 +1,15 @@
+**.gitignore**
+OS files
+.DS_Store
+Thumbs.db
+Editor folders
+.vscode/
+.idea/
+*.log
+A few notes on what I did and what's left for you:
+
+- **No React/JSX** — the component's state (`step`, `stats`, hover) is now handled with plain DOM APIs and event delegation (faster than one listener per cell across 4,160 divs).
+- **All calculations are untouched** — same formulas, same constants, same output.
+- **Favicon** — I referenced `favicon.ico` in the HTML, but couldn't generate a binary `.ico` file here. Drop any `.ico` file (or use a free favicon generator) into the project root with that name.
+- **OG image** — I referenced `assets/images/og-preview.png` for social previews; add a screenshot there once you have one, or remove those two meta tags if you'd rather skip it.
+- Swap `yourusername` and `Your Name` placeholders in the README, LICENSE, and meta tags before pushing.
